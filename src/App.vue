@@ -124,12 +124,6 @@ export default {
   flex-wrap: wrap;
 }
 
-.brand-aaa {
-  font-family: STRATFORD, sans-serif;
-  font-weight: 700;
-  font-size: 48px;
-  line-height: 1;
-}
 
 .brand-sub {
   font-style: normal;
@@ -175,12 +169,6 @@ export default {
     max-width: 1280px;
   }
 
-  .brand-aaa {
-    font-family: STRATFORD, sans-serif;
-    font-weight: 700;
-    font-size: 48px;
-    line-height: 1;
-  }
 }
 
 .site-header.is-white {

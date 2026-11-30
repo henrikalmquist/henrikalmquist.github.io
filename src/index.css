@@ -71,11 +71,17 @@ a { text-decoration: underline; font-style: normal; }
 .prose a { text-decoration: none; font-style: italic; }
 
 /* Header specifics (so sizes don’t drift) */
-.brand-aaa {            /* the only big text on the site */
+.brand-aaa,
+.aaa-display {
   font-family: STRATFORD, sans-serif;
   font-weight: 700;
-  font-size: 56px;
-
+  font-size: 48px;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-synthesis: none;
 }
 .brand-sub {            /* subtitle row in header */
   font-style: italic;
